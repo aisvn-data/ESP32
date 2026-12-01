@@ -99,6 +99,10 @@ And now looking for prospect temp station candidates:
 | light sleep   | 9         | 2,5     | 1,6          |
 | deep sleep    | 0,18      | 0,79    | 0,063        |
 
+I use the LoLin32 Lite for my Solar project. Currently projected runtime: 200 days (instead of documented 36 days from 2020). Supports OTA now, but short WiFi-ontime and only transmit every hour, measuring every 10 minutes.
+
+Calculated max runtime with 0.063 mA in deep sleep on the 2000 mAh battery: 31746 hours or 1322 days.
+
 ## History
 
 This repository started in March 2019. I was new to the ESP8266 and ESP32 and took the first steps with both, documentation on GitHub and using BLE. The [T200](https://github.com/kreier/T200) was a successful robot car project from this time, controlled by Bluetooth BLE.
